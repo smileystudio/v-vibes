@@ -543,4 +543,36 @@ document.addEventListener('DOMContentLoaded', () => {
     animateParticles();
   }
 
+
+  // --------------------------------------------------------------------------
+  // 9. MOBILE APP BOTTOM TAB BAR SCROLL-SPY
+  // --------------------------------------------------------------------------
+  const appNavItems = document.querySelectorAll('.app-nav-item');
+  if (appNavItems.length > 0 && 'IntersectionObserver' in window) {
+    const setActiveTab = (sectionId) => {
+      appNavItems.forEach(item => {
+        item.classList.toggle('active', item.getAttribute('data-section') === sectionId);
+      });
+    };
+
+    appNavItems.forEach(item => {
+      item.addEventListener('click', () => {
+        setActiveTab(item.getAttribute('data-section'));
+      });
+    });
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          setActiveTab(entry.target.id);
+        }
+      });
+    }, { rootMargin: '-35% 0px -50% 0px', threshold: 0.01 });
+
+    ['hero', 'timeline', 'discography', 'spotify', 'awards'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) sectionObserver.observe(el);
+    });
+  }
+
 });

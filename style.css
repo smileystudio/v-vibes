@@ -33,7 +33,9 @@
 /* --------------------------------------------------------------------------
    GLOBAL RESET & BASE
    -------------------------------------------------------------------------- */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -53,6 +55,7 @@ body {
   color: var(--text-main);
   overflow-x: hidden;
   position: relative;
+  -webkit-tap-highlight-color: transparent;
   transition: background-color 0.4s ease, color 0.4s ease;
 }
 
@@ -65,13 +68,16 @@ body {
 ::-webkit-scrollbar {
   width: 9px;
 }
+
 ::-webkit-scrollbar-track {
   background: var(--bg-dark);
 }
+
 ::-webkit-scrollbar-thumb {
   background: var(--border-color);
   border-radius: 6px;
 }
+
 ::-webkit-scrollbar-thumb:hover {
   background: var(--primary);
 }
@@ -156,10 +162,10 @@ button {
   border: 1px solid var(--border-color);
   border-radius: 20px;
   box-shadow: var(--card-shadow);
-  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), 
-              border-color 0.3s ease, 
-              background-color 0.3s ease, 
-              box-shadow 0.3s ease;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .glass-panel:hover {
@@ -305,9 +311,20 @@ button {
 }
 
 @keyframes fabPulse {
-  0% { transform: translate(-50%, -50%) scale(0.9); opacity: 0.85; }
-  60% { transform: translate(-50%, -50%) scale(1.6); opacity: 0; }
-  100% { transform: translate(-50%, -50%) scale(1.6); opacity: 0; }
+  0% {
+    transform: translate(-50%, -50%) scale(0.9);
+    opacity: 0.85;
+  }
+
+  60% {
+    transform: translate(-50%, -50%) scale(1.6);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate(-50%, -50%) scale(1.6);
+    opacity: 0;
+  }
 }
 
 .fab-content {
@@ -369,18 +386,25 @@ button {
 .fab-btn.active .fab-waves span:nth-child(1) {
   animation: fabWaveAnim 0.7s infinite alternate ease-in-out;
 }
+
 .fab-btn:hover .fab-waves span:nth-child(2),
 .fab-btn.active .fab-waves span:nth-child(2) {
   animation: fabWaveAnim 0.5s infinite alternate ease-in-out 0.15s;
 }
+
 .fab-btn:hover .fab-waves span:nth-child(3),
 .fab-btn.active .fab-waves span:nth-child(3) {
   animation: fabWaveAnim 0.8s infinite alternate ease-in-out 0.3s;
 }
 
 @keyframes fabWaveAnim {
-  0% { transform: scaleY(0.2); }
-  100% { transform: scaleY(1); }
+  0% {
+    transform: scaleY(0.2);
+  }
+
+  100% {
+    transform: scaleY(1);
+  }
 }
 
 @media (max-width: 600px) {
@@ -484,8 +508,8 @@ body.splash-active {
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
-              visibility 0.65s ease,
-              transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    visibility 0.65s ease,
+    transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .birthday-splash.is-closing {
@@ -522,6 +546,7 @@ body.splash-active {
     opacity: 0;
     transform: translateY(20px) scale(0.96);
   }
+
   100% {
     opacity: 1;
     transform: translateY(0) scale(1);
@@ -776,13 +801,29 @@ body.splash-active {
 }
 
 @keyframes posterFlip {
-  0%, 45% { opacity: 1; }
-  55%, 100% { opacity: 0; }
+
+  0%,
+  45% {
+    opacity: 1;
+  }
+
+  55%,
+  100% {
+    opacity: 0;
+  }
 }
 
 @keyframes posterFlipOpposite {
-  0%, 45% { opacity: 0; }
-  55%, 100% { opacity: 1; }
+
+  0%,
+  45% {
+    opacity: 0;
+  }
+
+  55%,
+  100% {
+    opacity: 1;
+  }
 }
 
 .era-heading {
@@ -1652,11 +1693,25 @@ body.splash-active {
 }
 
 @keyframes heartPulse {
-  0% { transform: scale(1); }
-  14% { transform: scale(1.3); }
-  28% { transform: scale(1); }
-  42% { transform: scale(1.2); }
-  70% { transform: scale(1); }
+  0% {
+    transform: scale(1);
+  }
+
+  14% {
+    transform: scale(1.3);
+  }
+
+  28% {
+    transform: scale(1);
+  }
+
+  42% {
+    transform: scale(1.2);
+  }
+
+  70% {
+    transform: scale(1);
+  }
 }
 
 .smiley-brand-text {
@@ -1727,10 +1782,13 @@ body.splash-active {
 }
 
 @keyframes revealDotPulse {
-  0%, 100% {
+
+  0%,
+  100% {
     transform: scale(1);
     opacity: 0.85;
   }
+
   50% {
     transform: scale(1.45);
     opacity: 1;
@@ -1846,8 +1904,13 @@ body.splash-active {
 }
 
 @keyframes progressShimmer {
-  0% { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
 }
 
 .section-wip-pill {
@@ -1887,10 +1950,14 @@ body.splash-active {
 }
 
 @keyframes wipBounce {
-  0%, 80%, 100% {
+
+  0%,
+  80%,
+  100% {
     transform: scale(0.6);
     opacity: 0.4;
   }
+
   40% {
     transform: scale(1.15);
     opacity: 1;
@@ -1927,12 +1994,10 @@ body.splash-active {
 .skeleton-line {
   height: 12px;
   border-radius: 6px;
-  background: linear-gradient(
-    90deg,
-    rgba(var(--primary-rgb), 0.08) 25%,
-    rgba(var(--primary-rgb), 0.22) 50%,
-    rgba(var(--primary-rgb), 0.08) 75%
-  );
+  background: linear-gradient(90deg,
+      rgba(var(--primary-rgb), 0.08) 25%,
+      rgba(var(--primary-rgb), 0.22) 50%,
+      rgba(var(--primary-rgb), 0.08) 75%);
   background-size: 200% 100%;
   animation: progressShimmer 2.2s infinite linear;
 }
@@ -1976,7 +2041,14 @@ body.splash-active {
 }
 
 /* --------------------------------------------------------------------------
-   RESPONSIVE DESIGN (TABLETS & PHONES)
+   MOBILE APP BOTTOM NAVIGATION BAR
+   -------------------------------------------------------------------------- */
+.mobile-app-nav {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE DESIGN (TABLETS & PHONES — APP-LIKE EXPERIENCE)
    -------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
   .hero-stats-grid {
@@ -1985,7 +2057,7 @@ body.splash-active {
 
   .bookends-grid {
     grid-template-columns: 1fr;
-    gap: 3rem;
+    gap: 2.5rem;
   }
 
   .bookends-divider {
@@ -2002,12 +2074,178 @@ body.splash-active {
 }
 
 @media (max-width: 768px) {
+  main {
+    padding-bottom: calc(78px + env(safe-area-inset-bottom));
+  }
+
+  .section {
+    padding: 3.5rem 0;
+  }
+
+  /* Native App Bottom Tab Bar */
+  .mobile-app-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 950;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    align-items: center;
+    background: rgba(14, 11, 7, 0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-top: 1px solid rgba(var(--primary-rgb), 0.28);
+    padding: 0.45rem 0.35rem calc(0.45rem + env(safe-area-inset-bottom));
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.75);
+  }
+
+  .app-nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.22rem;
+    padding: 0.35rem 0.25rem;
+    border-radius: 12px;
+    color: var(--text-dim);
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    transition: color 0.2s ease, transform 0.15s ease, background-color 0.2s ease;
+  }
+
+  .app-nav-item i {
+    font-size: 1.08rem;
+    transition: transform 0.2s ease;
+  }
+
+  .app-nav-item.active {
+    color: var(--primary);
+    background: rgba(var(--primary-rgb), 0.12);
+  }
+
+  .app-nav-item.active i {
+    transform: translateY(-1px) scale(1.08);
+  }
+
+  .app-nav-item:active,
+  .btn:active,
+  .scrub-btn:active,
+  .filter-pill:active,
+  .quiz-opt-btn:active {
+    transform: scale(0.95);
+  }
+
+  /* Keep Spotify FAB above bottom tab bar */
+  .spotify-fab {
+    bottom: calc(82px + env(safe-area-inset-bottom)) !important;
+    right: 14px !important;
+  }
+
+  /* Compact First Look Bar */
+  .first-look-bar {
+    padding: 0.45rem 0;
+  }
+
+  .first-look-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .first-look-text {
+    font-size: 0.76rem;
+    line-height: 1.35;
+  }
+
+  .first-look-progress-wrap {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .first-look-track {
+    flex: 1;
+    max-width: 220px;
+  }
+
+  /* Splash Screen on Mobile */
+  .splash-card {
+    padding: 1.75rem 1.25rem;
+    border-radius: 22px;
+  }
+
+  .splash-top {
+    justify-content: center;
+    margin-bottom: 1.1rem;
+  }
+
+  .splash-open-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Hero App Bento */
   .hero-section {
-    padding-top: 3.5rem;
+    min-height: auto;
+    padding-top: 2.25rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero-announcement {
+    font-size: 0.72rem;
+    padding: 0.35rem 0.8rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-subtitle {
+    margin-bottom: 2rem;
+    font-size: 0.98rem;
   }
 
   .hero-stats-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-stats-grid .stat-card {
+    padding: 1.1rem 0.75rem;
+    border-radius: 16px;
+  }
+
+  .hero-stats-grid .stat-card:last-child {
+    grid-column: span 2;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  /* Horizontal Swipeable Scrubber & Filter Chips */
+  .timeline-scrubber,
+  .disco-filters {
+    display: flex;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    gap: 0.55rem;
+    padding: 0.25rem 0.25rem 0.65rem;
+    scrollbar-width: none;
+  }
+
+  .timeline-scrubber::-webkit-scrollbar,
+  .disco-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .scrub-btn,
+  .filter-pill {
+    flex: 0 0 auto;
+    scroll-snap-align: start;
   }
 
   .timeline-track::before {
@@ -2016,25 +2254,66 @@ body.splash-active {
 
   .timeline-item {
     grid-template-columns: 36px 1fr;
+    gap: 0.85rem;
+  }
+
+  .era-card,
+  .tribute-box,
+  .quiz-container {
+    padding: 1.5rem 1.2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  /* App-Style Horizontal Snap-Scroll Card Shelves */
+  .disco-grid,
+  .awards-grid {
+    display: flex !important;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
     gap: 1rem;
+    padding: 0.25rem 0.25rem 1rem;
+    scrollbar-width: none;
+  }
+
+  .disco-grid::-webkit-scrollbar,
+  .awards-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+  .disco-card,
+  .award-trophy-card {
+    flex: 0 0 84%;
+    scroll-snap-align: start;
   }
 }
 
 @media (max-width: 480px) {
-  .hero-stats-grid {
-    grid-template-columns: 1fr;
-  }
-
   .hero-cta-group {
     flex-direction: column;
     width: 100%;
+    gap: 0.75rem;
   }
 
   .hero-cta-group .btn {
     width: 100%;
+    justify-content: center;
   }
 
   .era-image-duo {
     grid-template-columns: 1fr;
+  }
+
+  .spotify-header-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.85rem;
+  }
+
+  .spotify-header-bar .btn-spotify {
+    width: 100%;
+    justify-content: center;
   }
 }
