@@ -1,0 +1,1179 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="folk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Vasuki Vaibhav • V Vibes | Birthday E-Gift & 10-Year Tribute</title>
+  <meta name="description"
+    content="A special Birthday E-Gift for Vasuki Vaibhav (Dec 7, 2026) — celebrating his birthday and a decade of musical mastery from Rama Rama Re (Oct 21, 2016) to 2026.">
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Outfit:wght@300;400;500;600;700;800&family=Rozha+One&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Ambient Audio Visualizer & Background Particles -->
+  <canvas id="particleCanvas" class="ambient-canvas"></canvas>
+  <div class="ambient-glow glow-top"></div>
+  <div class="ambient-glow glow-bottom"></div>
+
+  <!-- BIRTHDAY E-GIFT SPLASH SCREEN -->
+  <div class="birthday-splash" id="birthdaySplash" role="dialog" aria-modal="true"
+    aria-labelledby="splashTitle">
+    <div class="splash-glow"></div>
+    <div class="splash-card glass-panel">
+      <div class="splash-top">
+        <span class="gift-ribbon"><i class="fa-solid fa-cake-candles"></i> BIRTHDAY E-GIFT • FIRST LOOK</span>
+        <span class="gift-date">07 DEC 2026</span>
+      </div>
+
+      <div class="splash-kannada">ಹುಟ್ಟುಹಬ್ಬದ ಹಾರ್ದಿಕ ಶುಭಾಶಯಗಳು</div>
+
+      <h2 class="splash-title" id="splashTitle">
+        HAPPY BIRTHDAY <span class="gradient-text">VASUKI VAIBHAV</span>
+      </h2>
+
+      <div class="gift-meta">
+        <span><strong>To:</strong> Vasuki Vaibhav</span>
+        <span class="gift-divider">•</span>
+        <span><strong>From:</strong> Sriram Thirthahalli &amp; Smiley Studio</span>
+      </div>
+
+      <p class="gift-message">
+        “Today is all about you! We crafted this interactive musical time-capsule as a special birthday e-gift to
+        celebrate your voice, your poetry, and 10 unforgettable years of melodies that live in our hearts.”
+      </p>
+
+      <button type="button" class="btn btn-primary splash-open-btn" id="openGiftBtn">
+        <span><i class="fa-solid fa-gift"></i> Open Your Birthday E-Gift</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M5 12h14M12 5l7 7-7 7" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Spotify Floating Action Button (FAB) with Idle/Active states -->
+  <aside class="spotify-fab" id="spotifyFab" aria-label="Spotify Quick Access">
+    <button class="fab-btn" id="fabBtn" aria-label="Listen to Vasuki Vaibhav on Spotify"
+      title="Stream Decade Catalog on Spotify">
+      <span class="fab-pulse-ring"></span>
+      <span class="fab-icon-wrap">
+        <svg class="spotify-fab-svg" width="28" height="28" viewBox="0 0 24 24" fill="#1DB954">
+          <path
+            d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.495 17.306c-.216.353-.674.466-1.027.25-2.825-1.726-6.381-2.116-10.57-1.159-.404.092-.81-.157-.902-.561-.092-.404.157-.81.561-.902 4.588-1.049 8.52-.604 11.688 1.345.353.216.466.674.25 1.027zm1.468-3.262c-.272.441-.849.582-1.29.31-3.232-1.986-8.158-2.56-11.981-1.399-.499.151-1.028-.135-1.179-.634-.151-.499.135-1.028.634-1.179 4.372-1.327 9.803-.687 13.506 1.589.441.272.582.849.31 1.29zm.126-3.41c-3.874-2.3-10.264-2.512-13.974-1.385-.594.18-1.222-.157-1.402-.751-.18-.594.157-1.222.751-1.402 4.259-1.293 11.312-1.045 15.787 1.611.535.318.71 1.011.392 1.546-.318.535-1.011.71-1.554.381z" />
+        </svg>
+      </span>
+      <span class="fab-content">
+        <span class="fab-title">Spotify</span>
+        <span class="fab-sub">Decade Catalog</span>
+      </span>
+      <span class="fab-waves">
+        <span></span><span></span><span></span>
+      </span>
+    </button>
+  </aside>
+
+  <main>
+    <!-- FIRST LOOK LIVE PROGRESS BANNER -->
+    <div class="first-look-bar" id="firstLookBar">
+      <div class="container first-look-inner">
+        <div class="first-look-left">
+          <span class="reveal-pulse-dot" aria-hidden="true"></span>
+          <span class="first-look-badge">FIRST LOOK PREVIEW</span>
+          <span class="first-look-text">Building the full experience — more chapters &amp; surprises adding up in the upcoming days!</span>
+        </div>
+        <div class="first-look-progress-wrap" aria-label="First look build progress">
+          <span class="first-look-pct">65% Built</span>
+          <div class="first-look-track">
+            <div class="first-look-fill"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-container">
+
+        <div class="hero-announcement" data-gsap="fade-down">
+          <span class="sparkle"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+          <span class="announcement-text">A HISTORIC MILESTONE: OCTOBER 21, 2016 ➔ OCTOBER 21, 2026</span>
+          <span class="pill-milestone">10 YEARS TODAY</span>
+        </div>
+
+        <div class="hero-kannada-tagline" data-gsap="fade-up">
+          ೧೦ ಸಂವತ್ಸರಗಳ ನಾದಯಾನ • ದಶಮಾನೋತ್ಸವದ ಸಂಭ್ರಮ
+        </div>
+
+        <h1 class="hero-title" data-gsap="title-reveal">
+          A DECADE OF <span class="gradient-text">VASUKI VAIBHAV</span>
+        </h1>
+
+        <p class="hero-subtitle" data-gsap="fade-up">
+          From the unpaved rustic sands of <em>Rama Rama Re...</em> (Oct 21, 2016) to pan-Indian anthems and mega
+          releases in 2026 — celebrating 10 years of poetic soul, folk vibrancy, and cinematic magic.
+        </p>
+
+        <!-- Stat Highlights Counter -->
+        <div class="hero-stats-grid" data-gsap="stagger-stats">
+          <div class="stat-card glass-panel">
+            <div class="stat-number" data-target="10">0</div>
+            <div class="stat-label">Glorious Years</div>
+            <div class="stat-sub">2016 – 2026</div>
+          </div>
+          <div class="stat-card glass-panel">
+            <div class="stat-number" data-target="22">0</div>
+            <div class="stat-label">Feature Soundtracks</div>
+            <div class="stat-sub">Kannada & Telugu</div>
+          </div>
+          <div class="stat-card glass-panel">
+            <div class="stat-number" data-target="2">0</div>
+            <div class="stat-label">Filmfare Best Music</div>
+            <div class="stat-sub">Kannada Champion</div>
+          </div>
+          <div class="stat-card glass-panel">
+            <div class="stat-number" data-target="1">0</div>
+            <div class="stat-label">SIIMA Best Lyricist</div>
+            <div class="stat-sub">Ninna Sanihake</div>
+          </div>
+          <div class="stat-card glass-panel">
+            <div class="stat-number" data-target="100">0</div><span class="plus-sign">+</span>
+            <div class="stat-label">Soulful Melodies</div>
+            <div class="stat-sub">Singing & Composing</div>
+          </div>
+        </div>
+
+        <div class="hero-cta-group" data-gsap="fade-up">
+          <a href="#decade-bookends" class="btn btn-primary">
+            <span>Explore 2016 vs 2026 Journey</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg>
+          </a>
+          <a href="#spotify" class="btn btn-secondary">
+            <span><i class="fa-solid fa-headphones"></i> Stream on Spotify</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DECADE BOOKENDS: THEN & NOW (2016 vs 2026) -->
+    <section class="section decade-bookends" id="decade-bookends">
+      <div class="container">
+        <div class="section-header text-center" data-gsap="fade-up">
+          <div class="section-tag">THE 10-YEAR TRANSFORMATION</div>
+          <h2 class="section-title">Then & Now: <span class="gradient-text">2016 ➔ 2026</span></h2>
+          <p class="section-description">
+            Compare the very day it began on <strong>October 21st, 2016</strong> with the debut indie classic <em>Rama
+              Rama Re...</em>, to the celebrated multi-industry maestro in <strong>October 2026</strong>.
+          </p>
+          <div class="section-wip-pill">
+            <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>First Look • More rare 2016–2026 archives adding up soon</span>
+          </div>
+        </div>
+
+        <!-- Interactive Split Comparison -->
+        <div class="bookends-grid">
+
+          <!-- 2016 ERA CARD -->
+          <div class="era-card glass-panel era-2016" data-gsap="slide-right">
+            <div class="era-badge-strip">
+              <span class="era-pill">THE GENESIS • OCT 21, 2016</span>
+              <span class="era-tag">Debut Sensation</span>
+            </div>
+
+            <div class="era-image-duo">
+              <div class="img-frame portrait-frame">
+                <img src="./Vasuki Vaibhav on 2016.jpeg" alt="Vasuki Vaibhav in 2016" loading="lazy">
+                <span class="img-caption">Vasuki Vaibhav (2016)</span>
+              </div>
+              <div class="img-frame poster-frame">
+                <img src="./Rama Rama Re on Oct 2016.jpg" alt="Rama Rama Re Movie Poster released 21st October 2016"
+                  loading="lazy">
+                <span class="img-caption">Rama Rama Re... (Released Oct 21, 2016)</span>
+              </div>
+            </div>
+
+            <div class="era-content">
+              <h3 class="era-heading">The Raw, Indie Acoustic Debut</h3>
+              <p class="era-desc">
+                Directed by D. Satya Prakash, <em>Rama Rama Re...</em> hit theaters exactly 10 years ago today. Armed
+                with an acoustic guitar, folk percussion, and profound philosophy, Vasuki Vaibhav composed and sang
+                soul-stirring gems like <em>"Manasina Olage"</em> and <em>"Nanna Kavalilla"</em> that instantly captured
+                Kannada film lovers.
+              </p>
+              <ul class="era-highlights">
+                <li><i class="fa-solid fa-star"></i> Debut as Music Director, Lyricist &amp; Singer</li>
+                <li><i class="fa-solid fa-star"></i> Roots steeped in Bengaluru’s legendary Spandana theatre</li>
+                <li><i class="fa-solid fa-star"></i> Pioneered a minimalist, earthy, organic sound in Sandalwood</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- COMPARISON CENTRAL CONNECTOR -->
+          <div class="bookends-divider" data-gsap="pulse-center">
+            <div class="divider-circle">
+              <span class="decade-count">10</span>
+              <span class="decade-unit">YEARS</span>
+            </div>
+            <div class="divider-line"></div>
+          </div>
+
+          <!-- 2026 ERA CARD -->
+          <div class="era-card glass-panel era-2026" data-gsap="slide-left">
+            <div class="era-badge-strip">
+              <span class="era-pill pill-gold">THE SUMMIT • OCT 21, 2026</span>
+              <span class="era-tag tag-celebration">10 Years Completed</span>
+            </div>
+
+            <div class="era-image-duo">
+              <div class="img-frame portrait-frame">
+                <img src="./Vasuki Vaibhav on 2026.jpg" alt="Vasuki Vaibhav in 2026" loading="lazy">
+                <span class="img-caption">Vasuki Vaibhav (2026)</span>
+              </div>
+              <div class="img-frame poster-frame multi-poster">
+                <img src="./Recent movie poster on Oct 2026.jpg" alt="Anna From Mexico poster Oct 2026" loading="lazy"
+                  class="poster-sub poster-oct">
+                <img src="./Recent movie poster on Sep 2026.jpg" alt="Romancham poster Sep 2026" loading="lazy"
+                  class="poster-sub poster-sep">
+                <span class="img-caption">Recent 2026 Blockbusters</span>
+              </div>
+            </div>
+
+            <div class="era-content">
+              <h3 class="era-heading">The Modern Maestro & Hitmaker</h3>
+              <p class="era-desc">
+                Fast forward to October 2026! Today, Vasuki is a two-time Filmfare Award-winning maestro and versatile
+                performer. Celebrating his 10th anniversary with power-packed releases including Daali Dhananjaya's
+                action entertainer <em>"Anna From Mexico"</em> (Oct 2026) and the Sandeep Reddy Vanga-presented Telugu
+                project <em>"Romancham"</em> (Sep 2026).
+              </p>
+              <ul class="era-highlights">
+                <li><i class="fa-solid fa-trophy"></i> 2x Filmfare Awards South (Best Music Director)</li>
+                <li><i class="fa-solid fa-trophy"></i> SIIMA Best Lyricist Award winner</li>
+                <li><i class="fa-solid fa-fire"></i> Dominating Kannada &amp; Telugu film industries with genre-bending music</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 10-YEAR TIMELINE SECTION -->
+    <section class="section timeline-section" id="timeline">
+      <div class="container">
+        <div class="section-header text-center" data-gsap="fade-up">
+          <div class="section-tag">CHRONOLOGICAL ODYSSEY</div>
+          <h2 class="section-title">The 10-Year Musical Journey <span class="gradient-text">(2016 – 2026)</span></h2>
+          <p class="section-description">
+            Step through every milestone, every album, and pivotal moment documented throughout Vasuki Vaibhav's
+            phenomenal decade.
+          </p>
+          <div class="section-wip-pill">
+            <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>Loading more milestones &amp; behind-the-scenes stories...</span>
+          </div>
+        </div>
+
+        <!-- Timeline Scrubber Year Selector -->
+        <div class="timeline-scrubber" id="timelineScrubber">
+          <button class="scrub-btn active" data-year="2016">2016</button>
+          <button class="scrub-btn" data-year="2017">2017</button>
+          <button class="scrub-btn" data-year="2018">2018</button>
+          <button class="scrub-btn" data-year="2019">2019</button>
+          <button class="scrub-btn" data-year="2020">2020</button>
+          <button class="scrub-btn" data-year="2021">2021</button>
+          <button class="scrub-btn" data-year="2022">2022</button>
+          <button class="scrub-btn" data-year="2023">2023</button>
+          <button class="scrub-btn" data-year="2024">2024</button>
+          <button class="scrub-btn scrub-highlight" data-year="2026">2026</button>
+        </div>
+
+        <!-- Timeline Cards Container -->
+        <div class="timeline-track" id="timelineTrack">
+
+          <!-- 2016 -->
+          <article class="timeline-item" data-year="2016" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2016</span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="card-meta">
+                <span class="badge-role">The Genesis</span>
+                <span class="badge-date">Oct 21, 2016</span>
+              </div>
+              <h3 class="card-title">Rama Rama Re... & Silver Screen Debut</h3>
+              <p class="card-text">
+                Vasuki’s breakthrough as composer, lyricist, and playback singer in D. Satya Prakash's critically
+                acclaimed road drama <em>Rama Rama Re...</em>. The songs resonated for their raw acoustic depth,
+                philosophic lyrics, and unconventional orchestration. He also appeared as an actor in <em>Urvi</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-music"></i> Rama Rama Re...</span>
+                <span class="chip"><i class="fa-solid fa-masks-theater"></i> Urvi (Actor)</span>
+                <span class="chip"><i class="fa-solid fa-star"></i> "Manasina Olage"</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2017 -->
+          <article class="timeline-item" data-year="2017" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2017</span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="card-meta">
+                <span class="badge-role">The Voice</span>
+                <span class="badge-date">2017</span>
+              </div>
+              <h3 class="card-title">Vocal Magic & Cinematic Appearances</h3>
+              <p class="card-text">
+                Vasuki’s distinct, deeply textured vocal tone caught the ears of Karnataka’s top filmmakers. He
+                contributed unforgettable playback vocals while taking on character roles in significant works like
+                <em>Allama</em> and the acclaimed thriller <em>Shuddhi</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-masks-theater"></i> Allama (Actor)</span>
+                <span class="chip"><i class="fa-solid fa-masks-theater"></i> Shuddhi (Actor)</span>
+                <span class="chip"><i class="fa-solid fa-microphone"></i> Independent Vocalist</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2018 -->
+          <article class="timeline-item" data-year="2018" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2018</span>
+            </div>
+            <div class="timeline-card glass-panel highlight-card">
+              <div class="card-meta">
+                <span class="badge-role badge-award">Filmfare Triumph</span>
+                <span class="badge-date">2018</span>
+              </div>
+              <h3 class="card-title">Sarkari Hi. Pra. Shaale Kasaragodu: The Golden Epoch</h3>
+              <p class="card-text">
+                Teaming up with Rishab Shetty for <em>Sarkari Hi. Pra. Shaale, Kasaragodu, Koduge: Ramanna Rai</em>,
+                Vasuki crafted an all-time classic soundtrack. From the playful nostalgia of <em>"Dadda Song"</em> to
+                the coastal breeze of <em>"Karavali"</em> and romantic <em>"Arere Avala Naguva"</em>, the album swept
+                awards, including the **Filmfare Award for Best Music Director**. He also scored <em>Ondalla
+                  Eradalla</em>, <em>Churikatte</em>, and Telugu remake <em>Aatagadharaa Siva</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-trophy"></i> Filmfare Winner: Best Music</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Dadda Song</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Karavali</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Ondalla Eradalla</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Aatagadharaa Siva (Telugu)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2019 -->
+          <article class="timeline-item" data-year="2019" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2019</span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="card-meta">
+                <span class="badge-role">Household Icon</span>
+                <span class="badge-date">2019 – 2020</span>
+              </div>
+              <h3 class="card-title">Bigg Boss Kannada Season 7 & Mundina Nildana</h3>
+              <p class="card-text">
+                Vasuki entered the <em>Bigg Boss Kannada Season 7</em> house, emerging as the beloved 2nd Runner-Up.
+                Inside the house, his spontaneous songwriting and soulful impromptu sessions endeared him to millions
+                across Karnataka. On the film front, he delivered the melodious anthem <em>"Innunu Bekagide"</em> in
+                <em>Mundina Nildana</em>, composed for <em>Bhinna</em>, and was part of the anthology <em>Katha
+                  Sangama</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-tv"></i> Bigg Boss Kannada 7 (Finalist)</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Mundina Nildana</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Katha Sangama</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Bhinna</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2020 -->
+          <article class="timeline-item" data-year="2020" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2020</span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="card-meta">
+                <span class="badge-role">Quirky & Genre-Bending</span>
+                <span class="badge-date">2020</span>
+              </div>
+              <h3 class="card-title">French Biriyani & Law</h3>
+              <p class="card-text">
+                During the height of OTT cinema, Vasuki scored the quirky comedy <em>French Biriyani</em> starring
+                Danish Sait. As both composer and lyricist, he delivered eccentric chartbusters like <em>"The Bangalore
+                  Song"</em> and <em>"Hogbitta Hogbitta"</em>, earning a SIIMA nomination. He also composed the original
+                score for legal thriller <em>Law</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-music"></i> French Biriyani (Composer &amp; Lyrics)</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Law</span>
+                <span class="chip"><i class="fa-solid fa-star"></i> SIIMA Nominee</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2021 -->
+          <article class="timeline-item" data-year="2021" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2021</span>
+            </div>
+            <div class="timeline-card glass-panel highlight-card">
+              <div class="card-meta">
+                <span class="badge-role badge-award">Filmfare & SIIMA Double</span>
+                <span class="badge-date">2021</span>
+              </div>
+              <h3 class="card-title">Badava Rascal Anthems & Ninna Sanihake</h3>
+              <p class="card-text">
+                A massive commercial triumph! Vasuki’s soundtrack for Daali Dhananjaya's <em>Badava Rascal</em> became
+                the sound of Karnataka's youth with hits like <em>"Udupi Hotelu"</em> and the viral love ballad
+                <em>"Ninna Gungalli"</em>. He won his **second Filmfare Award for Best Music Director**. Simultaneously,
+                his evocative songwriting for the title track of <em>Ninna Sanihake</em> won him the **SIIMA Best
+                Lyricist Award**.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-trophy"></i> Filmfare Award: Best Music Director</span>
+                <span class="chip"><i class="fa-solid fa-trophy"></i> SIIMA Award: Best Lyricist</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Ninna Gungalli</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Udupi Hotelu</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2022 -->
+          <article class="timeline-item" data-year="2022" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2022</span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="card-meta">
+                <span class="badge-role">Pan-Indian Footprint</span>
+                <span class="badge-date">2022</span>
+              </div>
+              <h3 class="card-title">Vikrant Rona, Man of the Match & Honeymoon</h3>
+              <p class="card-text">
+                Vasuki’s creative footprint expanded into high-profile screen presence and experimental soundtracks. He
+                composed for <em>Man of the Match</em> (also appearing as himself) and <em>Harikathe Alla
+                  Girikathe</em>, while acting as 'Balakrishna' in Kiccha Sudeep’s 3D fantasy thriller <em>Vikrant
+                  Rona</em> and playing a memorable cameo in the web series <em>Honeymoon</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-film"></i> Vikrant Rona (Actor)</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Man of the Match</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Harikathe Alla Girikathe</span>
+                <span class="chip"><i class="fa-solid fa-mobile-screen"></i> Honeymoon (Web Series)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2023 -->
+          <article class="timeline-item" data-year="2023" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2023</span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="card-meta">
+                <span class="badge-role">Folk Roots & Matrimony</span>
+                <span class="badge-date">2023</span>
+              </div>
+              <h3 class="card-title">Tagaru Palya, Tatsama Tadbhava & Wedding</h3>
+              <p class="card-text">
+                In 2023, Vasuki tied the knot with Brunda! Professionally, he celebrated rural Karnataka’s rich spirit
+                by composing and acting in <em>Tagaru Palya</em> (playing the bridegroom). He also served as composer
+                and lyricist for the edge-of-the-seat mystery <em>Tatsama Tadbhava</em> and rural drama
+                <em>Dooradarshana</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-ring"></i> Married Brunda</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Tagaru Palya (Composer &amp; Actor)</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Tatsama Tadbhava</span>
+                <span class="chip"><i class="fa-solid fa-music"></i> Dooradarshana</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2024 -->
+          <article class="timeline-item" data-year="2024" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot"></span>
+              <span class="marker-year">2024</span>
+            </div>
+            <div class="timeline-card glass-panel">
+              <div class="card-meta">
+                <span class="badge-role">Versatility Unleashed</span>
+                <span class="badge-date">2024</span>
+              </div>
+              <h3 class="card-title">Kotee & Mafia</h3>
+              <p class="card-text">
+                Vasuki composed songs and wrote poignant lyrics for <em>Kotee</em>, directed by Param. He also showcased
+                his acting versatility by playing 'Santhosh' in the high-voltage actioner <em>Mafia</em>.
+              </p>
+              <div class="card-chips">
+                <span class="chip"><i class="fa-solid fa-music"></i> Kotee (Songs &amp; Lyrics)</span>
+                <span class="chip"><i class="fa-solid fa-masks-theater"></i> Mafia (Actor)</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2026 -->
+          <article class="timeline-item" data-year="2026" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot dot-celebration"></span>
+              <span class="marker-year year-celebration">2026</span>
+            </div>
+            <div class="timeline-card glass-panel highlight-gold">
+              <div class="card-meta">
+                <span class="badge-role badge-gold">The Decennial Summit</span>
+                <span class="badge-date">Sep & Oct 2026</span>
+              </div>
+              <h3 class="card-title">Anna From Mexico & Romancham (10 Years Celebrated)</h3>
+              <p class="card-text">
+                Completing 10 years to the day on <strong>October 21, 2026</strong>! Vasuki rings in his decennial
+                jubilee with Daali Dhananjaya & Shankar Guru's big-ticket entertainer <em>"Anna From Mexico"</em> (A
+                Vasuki Vaibhav Musical, Oct 2026) and the Sandeep Reddy Vanga-presented Telugu project
+                <em>"Romancham"</em> (Bhadrakali Pictures, Sep 2026).
+              </p>
+              <div class="card-chips">
+                <span class="chip chip-gold"><i class="fa-solid fa-fire"></i> Anna From Mexico (Oct 2026)</span>
+                <span class="chip chip-gold"><i class="fa-solid fa-fire"></i> Romancham (Sep 2026)</span>
+                <span class="chip chip-gold"><i class="fa-solid fa-champagne-glasses"></i> 10 Years Completed!</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Timeline Loading / Adding Up Card -->
+          <article class="timeline-item timeline-wip-item" data-gsap="timeline-card">
+            <div class="timeline-marker">
+              <span class="marker-dot dot-wip"></span>
+              <span class="marker-year">NEXT</span>
+            </div>
+            <div class="timeline-card glass-panel wip-skeleton-card">
+              <div class="wip-card-header">
+                <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+                <span class="wip-card-label">More Milestones Adding Up...</span>
+              </div>
+              <div class="skeleton-line skeleton-title"></div>
+              <div class="skeleton-line skeleton-text"></div>
+              <div class="skeleton-line skeleton-text short"></div>
+              <p class="wip-card-note">Unseen studio stories, rare interviews &amp; upcoming 2027 projects loading soon.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLETE DISCOGRAPHY / FILMOGRAPHY MATRIX -->
+    <section class="section discography-section" id="discography">
+      <div class="container">
+        <div class="section-header text-center" data-gsap="fade-up">
+          <div class="section-tag">ARCHIVE OF CREATION</div>
+          <h2 class="section-title">The Master <span class="gradient-text">Discography</span></h2>
+          <p class="section-description">
+            Filter through over a decade of cinema compositions, singing contributions, songwriting, and screen roles.
+          </p>
+          <div class="section-wip-pill">
+            <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>Syncing more soundtracks, lyrics &amp; audio previews...</span>
+          </div>
+
+          <!-- Filter Pills -->
+          <div class="disco-filters" id="discoFilters">
+            <button class="filter-pill active" data-filter="all">All Works</button>
+            <button class="filter-pill" data-filter="composer">Composer</button>
+            <button class="filter-pill" data-filter="lyrics">Lyricist</button>
+            <button class="filter-pill" data-filter="actor">Actor</button>
+            <button class="filter-pill" data-filter="award">Award Winners</button>
+          </div>
+        </div>
+
+        <!-- Discography Grid -->
+        <div class="disco-grid" id="discoGrid">
+
+          <!-- 1. Rama Rama Re -->
+          <div class="disco-card glass-panel" data-role="composer lyrics" data-year="2016">
+            <div class="disco-top">
+              <span class="disco-year">2016</span>
+              <span class="disco-badge">Landmark Debut</span>
+            </div>
+            <h4 class="disco-title">Rama Rama Re...</h4>
+            <p class="disco-role">Composer, Lyricist & Singer</p>
+            <div class="disco-detail">Directed by D. Satya Prakash • Pathbreaking indie acoustic score.</div>
+            <div class="disco-tags">
+              <span>Manasina Olage</span>
+              <span>Nanna Kavalilla</span>
+              <span>Banna Banna</span>
+            </div>
+          </div>
+
+          <!-- 2. Sarkari Hi. Pra. Shaale -->
+          <div class="disco-card glass-panel card-winner" data-role="composer award" data-year="2018">
+            <div class="disco-top">
+              <span class="disco-year">2018</span>
+              <span class="disco-badge badge-gold">Filmfare Winner <i class="fa-solid fa-trophy"></i></span>
+            </div>
+            <h4 class="disco-title">Sarkari Hi. Pra. Shaale...</h4>
+            <p class="disco-role">Composer & Singer</p>
+            <div class="disco-detail">Directed by Rishab Shetty • Filmfare Award for Best Music Director.</div>
+            <div class="disco-tags">
+              <span>Dadda Song</span>
+              <span>Karavali</span>
+              <span>Arere Avala Naguva</span>
+              <span>He Sharade</span>
+            </div>
+          </div>
+
+          <!-- 3. Badava Rascal -->
+          <div class="disco-card glass-panel card-winner" data-role="composer award" data-year="2021">
+            <div class="disco-top">
+              <span class="disco-year">2021</span>
+              <span class="disco-badge badge-gold">Filmfare Winner <i class="fa-solid fa-trophy"></i></span>
+            </div>
+            <h4 class="disco-title">Badava Rascal</h4>
+            <p class="disco-role">Composer & Playback Singer</p>
+            <div class="disco-detail">Starring Daali Dhananjaya • Won Filmfare Best Music Director.</div>
+            <div class="disco-tags">
+              <span>Udupi Hotelu</span>
+              <span>Ninna Gungalli</span>
+              <span>Baglu Tegi Meri Jaan</span>
+            </div>
+          </div>
+
+          <!-- 4. French Biriyani -->
+          <div class="disco-card glass-panel" data-role="composer lyrics award" data-year="2020">
+            <div class="disco-top">
+              <span class="disco-year">2020</span>
+              <span class="disco-badge">SIIMA Nominee</span>
+            </div>
+            <h4 class="disco-title">French Biriyani</h4>
+            <p class="disco-role">Composer & Lyricist</p>
+            <div class="disco-detail">Starring Danish Sait • Produced by PRK Productions.</div>
+            <div class="disco-tags">
+              <span>The Bangalore Song</span>
+              <span>Hogbitta Hogbitta</span>
+              <span>Yen Swalpa Nodi</span>
+            </div>
+          </div>
+
+          <!-- 5. Ninna Sanihake -->
+          <div class="disco-card glass-panel card-winner" data-role="lyrics award" data-year="2021">
+            <div class="disco-top">
+              <span class="disco-year">2021</span>
+              <span class="disco-badge badge-gold">SIIMA Best Lyricist <i class="fa-solid fa-trophy"></i></span>
+            </div>
+            <h4 class="disco-title">Ninna Sanihake</h4>
+            <p class="disco-role">Lyricist</p>
+            <div class="disco-detail">Title Track Lyrics won SIIMA Award for Best Lyricist.</div>
+            <div class="disco-tags">
+              <span>Title Track</span>
+              <span>Romantic Poetics</span>
+            </div>
+          </div>
+
+          <!-- 6. Tagaru Palya -->
+          <div class="disco-card glass-panel" data-role="composer actor" data-year="2023">
+            <div class="disco-top">
+              <span class="disco-year">2023</span>
+              <span class="disco-badge">Composer & Actor</span>
+            </div>
+            <h4 class="disco-title">Tagaru Palya</h4>
+            <p class="disco-role">Composer & Actor (Groom)</p>
+            <div class="disco-detail">Celebrated rural comedy-drama produced by Daali Pictures.</div>
+            <div class="disco-tags">
+              <span>Tagaru Palya Title</span>
+              <span>Sambhar Song</span>
+            </div>
+          </div>
+
+          <!-- 7. Anna From Mexico -->
+          <div class="disco-card glass-panel highlight-gold" data-role="composer" data-year="2026">
+            <div class="disco-top">
+              <span class="disco-year">Oct 2026</span>
+              <span class="disco-badge badge-celebrate">10-Year Jubilee Release</span>
+            </div>
+            <h4 class="disco-title">Anna From Mexico</h4>
+            <p class="disco-role">Music Director (Vasuki Vaibhav Musical)</p>
+            <div class="disco-detail">Daali Dhananjaya, Shankar Guru & Satya Rayala. Released Oct 2026.</div>
+            <div class="disco-tags">
+              <span>Blockbuster Anthem</span>
+              <span>High Voltage</span>
+            </div>
+          </div>
+
+          <!-- 8. Romancham (Telugu) -->
+          <div class="disco-card glass-panel highlight-gold" data-role="composer" data-year="2026">
+            <div class="disco-top">
+              <span class="disco-year">Sep 2026</span>
+              <span class="disco-badge badge-celebrate">Telugu Special</span>
+            </div>
+            <h4 class="disco-title">Romancham (రోಮಾಂಚಕಂ)</h4>
+            <p class="disco-role">Music Director</p>
+            <div class="disco-detail">Sandeep Reddy Vanga presents • Bhadrakali Pictures.</div>
+            <div class="disco-tags">
+              <span>Horror-Comedy</span>
+              <span>Eclectic Beats</span>
+            </div>
+          </div>
+
+          <!-- 9. Vikrant Rona -->
+          <div class="disco-card glass-panel" data-role="actor" data-year="2022">
+            <div class="disco-top">
+              <span class="disco-year">2022</span>
+              <span class="disco-badge">Pan-India Actor</span>
+            </div>
+            <h4 class="disco-title">Vikrant Rona</h4>
+            <p class="disco-role">Actor (Role: Balakrishna)</p>
+            <div class="disco-detail">Anup Bhandari directorial starring Kiccha Sudeep.</div>
+            <div class="disco-tags">
+              <span>Pan-India 3D</span>
+              <span>Character Role</span>
+            </div>
+          </div>
+
+          <!-- 10. Tatsama Tadbhava -->
+          <div class="disco-card glass-panel" data-role="composer lyrics" data-year="2023">
+            <div class="disco-top">
+              <span class="disco-year">2023</span>
+              <span class="disco-badge">Composer & Lyrics</span>
+            </div>
+            <h4 class="disco-title">Tatsama Tadbhava</h4>
+            <p class="disco-role">Composer & Lyricist</p>
+            <div class="disco-detail">Starring Meghana Raj & Prajwal Devaraj. Eerie ambient motifs.</div>
+            <div class="disco-tags">
+              <span>Suspense Score</span>
+              <span>Lyrics</span>
+            </div>
+          </div>
+
+          <!-- 11. Ondalla Eradalla -->
+          <div class="disco-card glass-panel" data-role="composer" data-year="2018">
+            <div class="disco-top">
+              <span class="disco-year">2018</span>
+              <span class="disco-badge">National Award Winner Film</span>
+            </div>
+            <h4 class="disco-title">Ondalla Eradalla</h4>
+            <p class="disco-role">Composer</p>
+            <div class="disco-detail">Directed by D. Satya Prakash • Heartwarming rural narrative score.</div>
+            <div class="disco-tags">
+              <span>Rural Melodies</span>
+              <span>Banu Bhoomi</span>
+            </div>
+          </div>
+
+          <!-- 12. Mundina Nildana -->
+          <div class="disco-card glass-panel" data-role="composer" data-year="2019">
+            <div class="disco-top">
+              <span class="disco-year">2019</span>
+              <span class="disco-badge">Viral Hit</span>
+            </div>
+            <h4 class="disco-title">Mundina Nildana</h4>
+            <p class="disco-role">Composer ("Innunu Bekagide")</p>
+            <div class="disco-detail">One of the most streamed Kannada romantic melodies of 2019.</div>
+            <div class="disco-tags">
+              <span>Innunu Bekagide</span>
+              <span>Soul Romance</span>
+            </div>
+          </div>
+
+          <!-- 13. Kotee -->
+          <div class="disco-card glass-panel" data-role="composer lyrics" data-year="2024">
+            <div class="disco-top">
+              <span class="disco-year">2024</span>
+              <span class="disco-badge">Songs & Lyrics</span>
+            </div>
+            <h4 class="disco-title">Kotee</h4>
+            <p class="disco-role">Composer (Songs) & Lyricist</p>
+            <div class="disco-detail">Starring Daali Dhananjaya, directed by Param.</div>
+            <div class="disco-tags">
+              <span>Emotional Depth</span>
+              <span>Urban Folk</span>
+            </div>
+          </div>
+
+          <!-- 14. Aatagadharaa Siva -->
+          <div class="disco-card glass-panel" data-role="composer" data-year="2018">
+            <div class="disco-top">
+              <span class="disco-year">2018</span>
+              <span class="disco-badge">Telugu Remake</span>
+            </div>
+            <h4 class="disco-title">Aatagadharaa Siva</h4>
+            <p class="disco-role">Composer (Songs)</p>
+            <div class="disco-detail">Telugu adaptation of Rama Rama Re... directed by Chandra Siddhartha.</div>
+            <div class="disco-tags">
+              <span>Telugu Debut</span>
+              <span>Philosophical Folk</span>
+            </div>
+          </div>
+
+          <!-- Discography Loading / Adding Up Card -->
+          <div class="disco-card glass-panel wip-skeleton-card" data-role="composer lyrics actor award">
+            <div class="wip-card-header">
+              <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="wip-card-label">Adding More Tracks...</span>
+            </div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-text"></div>
+            <div class="skeleton-line skeleton-text short"></div>
+            <p class="wip-card-note">Full discography, singles &amp; audio previews arriving in the upcoming days.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- OFFICIAL SPOTIFY EMBEDDED PLAYER SECTION -->
+    <section class="section spotify-section" id="spotify">
+      <div class="container">
+        <div class="section-header text-center" data-gsap="fade-up">
+          <div class="section-tag">OFFICIAL SPOTIFY ARTIST PROFILE</div>
+          <h2 class="section-title">Stream the Decade on <span class="gradient-text">Spotify</span></h2>
+          <p class="section-description">
+            Immerse yourself in Vasuki Vaibhav's top streamed discography, chartbuster soundtracks, and soulful Kannada
+            folk anthems from 2016 to 2026.
+          </p>
+          <div class="section-wip-pill">
+            <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>Curating more exclusive playlists &amp; live sessions...</span>
+          </div>
+        </div>
+
+        <div class="spotify-container glass-panel" data-gsap="fade-up">
+          <div class="spotify-header-bar">
+            <div class="spotify-badge-group">
+              <span class="spotify-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="#1DB954">
+                  <path
+                    d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.495 17.306c-.216.353-.674.466-1.027.25-2.825-1.726-6.381-2.116-10.57-1.159-.404.092-.81-.157-.902-.561-.092-.404.157-.81.561-.902 4.588-1.049 8.52-.604 11.688 1.345.353.216.466.674.25 1.027zm1.468-3.262c-.272.441-.849.582-1.29.31-3.232-1.986-8.158-2.56-11.981-1.399-.499.151-1.028-.135-1.179-.634-.151-.499.135-1.028.634-1.179 4.372-1.327 9.803-.687 13.506 1.589.441.272.582.849.31 1.29zm.126-3.41c-3.874-2.3-10.264-2.512-13.974-1.385-.594.18-1.222-.157-1.402-.751-.18-.594.157-1.222.751-1.402 4.259-1.293 11.312-1.045 15.787 1.611.535.318.71 1.011.392 1.546-.318.535-1.011.71-1.554.381z" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="spotify-artist-name">Vasuki Vaibhav</h3>
+                <span class="spotify-status">Verified Artist • 10-Year Decennial Catalog</span>
+              </div>
+            </div>
+
+            <a href="https://open.spotify.com/artist/5vdQaS4RKtL7t7n6Php6A5" target="_blank" rel="noopener noreferrer"
+              class="btn btn-spotify">
+              <span>Open in Spotify</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Official Spotify Embed -->
+          <div class="spotify-embed-wrapper">
+            <iframe data-testid="embed-iframe" style="border-radius:12px"
+              src="https://open.spotify.com/embed/artist/5vdQaS4RKtL7t7n6Php6A5?utm_source=generator&theme=0&si=4a0deae75be34a5a"
+              width="100%" height="352" frameBorder="0" allowfullscreen=""
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"></iframe>
+          </div>
+
+          <div class="spotify-footer-meta">
+            <span><i class="fa-solid fa-music"></i> Featuring top tracks: <em>Manasina Olage</em>, <em>Arere Avala Naguva</em>, <em>Dadda Song</em>,
+              <em>Ninna Gungalli</em>, <em>The Bangalore Song</em> &amp; <em>Ninna Sanihake</em></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTOR & THEATRE ROOTS SECTION -->
+    <section class="section theatre-section" id="acting-theatre">
+      <div class="container">
+        <div class="section-header text-center" data-gsap="fade-up">
+          <div class="section-tag">BEYOND MUSIC DIRECTING</div>
+          <h2 class="section-title">The Actor & <span class="gradient-text">Rangabhoomi Roots</span></h2>
+          <p class="section-description">
+            Vasuki Vaibhav began not merely as a studio composer, but as an intense theatre artist, actor, and stage
+            playwright nurtured under legends like B. Jayashree.
+          </p>
+          <div class="section-wip-pill">
+            <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>More Spandana stage memories &amp; clips adding up soon...</span>
+          </div>
+        </div>
+
+        <div class="theatre-grid">
+
+          <div class="theatre-card glass-panel" data-gsap="slide-right">
+            <div class="theatre-icon"><i class="fa-solid fa-masks-theater"></i></div>
+            <h3>Spandana & The Stage</h3>
+            <p>
+              Growing up in Bengaluru’s thriving Kannada theatre movement, Vasuki honed his craft with the famed
+              *Spandana* theatre troupe. He sang, composed stage music, authored lyrics, acted in numerous plays, and
+              even produced stage productions before stepping onto cinema celluloid.
+            </p>
+            <div class="theatre-quote">
+              "Theatre taught me how music lives inside human emotion, silence, and breath."
+            </div>
+          </div>
+
+          <div class="theatre-card glass-panel" data-gsap="fade-up">
+            <div class="theatre-icon"><i class="fa-solid fa-film"></i></div>
+            <h3>Notable Film Roles</h3>
+            <ul class="role-list">
+              <li>
+                <strong>Vikrant Rona (2022):</strong> Played the intriguing character <em>Balakrishna</em> alongside
+                Kiccha Sudeep.
+              </li>
+              <li>
+                <strong>Tagaru Palya (2023):</strong> Played the endearing <em>Bridegroom</em>, celebrating rural
+                wedding humor.
+              </li>
+              <li>
+                <strong>Man of the Match (2022):</strong> Appeared as himself in D. Satya Prakash's meta comedy.
+              </li>
+              <li>
+                <strong>Mafia (2024):</strong> Action thrill in the character role of <em>Santhosh</em>.
+              </li>
+              <li>
+                <strong>Urvi, Allama & Shuddhi:</strong> Key early appearances highlighting his dramatic screen
+                presence.
+              </li>
+            </ul>
+          </div>
+
+          <div class="theatre-card glass-panel" data-gsap="slide-left">
+            <div class="theatre-icon"><i class="fa-solid fa-tv"></i></div>
+            <h3>Bigg Boss Kannada 7 Fame</h3>
+            <p>
+              During <em>Bigg Boss Kannada Season 7</em> (2019-2020), Vasuki Vaibhav won over every household in
+              Karnataka. His effortless spontaneous singing on morning alarms, witty camaraderie, and warmth earned him
+              the position of <strong>Second Runner-Up</strong> and cemented him as a household favorite.
+            </p>
+            <div class="theatre-stats">
+              <div class="t-stat">
+                <span class="num">112</span>
+                <span class="label">Days of Love</span>
+              </div>
+              <div class="t-stat">
+                <span class="num">2nd</span>
+                <span class="label">Runner-Up</span>
+              </div>
+              <div class="t-stat">
+                <span class="num">50+</span>
+                <span class="label">Impromptu Songs</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- AWARDS & RECOGNITION CABINET -->
+    <section class="section awards-section" id="awards">
+      <div class="container">
+        <div class="section-header text-center" data-gsap="fade-up">
+          <div class="section-tag">TROPHIES & HONORS</div>
+          <h2 class="section-title">The Accolades <span class="gradient-text">Cabinet</span></h2>
+          <p class="section-description">
+            Recognized by prestigious juries across South Indian cinema for exemplary music direction and lyric writing.
+          </p>
+          <div class="section-wip-pill">
+            <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>Updating full honors, citations &amp; press mentions...</span>
+          </div>
+        </div>
+
+        <div class="awards-grid">
+
+          <!-- Award 1 -->
+          <div class="award-trophy-card glass-panel" data-gsap="fade-up">
+            <div class="trophy-badge"><i class="fa-solid fa-trophy"></i> WINNER</div>
+            <div class="trophy-icon"><i class="fa-solid fa-medal"></i></div>
+            <h3 class="trophy-event">66th Filmfare Awards South (2019)</h3>
+            <div class="trophy-category">Best Music Director – Kannada</div>
+            <div class="trophy-movie">Sarkari Hi. Pra. Shaale, Kasaragodu, Koduge: Ramanna Rai</div>
+            <p class="trophy-note">Celebrated for blending coastal folk instruments with rich nostalgia and children's
+              choruses.</p>
+          </div>
+
+          <!-- Award 2 -->
+          <div class="award-trophy-card glass-panel" data-gsap="fade-up">
+            <div class="trophy-badge"><i class="fa-solid fa-trophy"></i> WINNER</div>
+            <div class="trophy-icon"><i class="fa-solid fa-medal"></i></div>
+            <h3 class="trophy-event">67th Filmfare Awards South (2022)</h3>
+            <div class="trophy-category">Best Music Director – Kannada</div>
+            <div class="trophy-movie">Badava Rascal</div>
+            <p class="trophy-note">For delivering statewide blockbusters like "Udupi Hotelu" and the romantic ballad
+              "Ninna Gungalli".</p>
+          </div>
+
+          <!-- Award 3 -->
+          <div class="award-trophy-card glass-panel" data-gsap="fade-up">
+            <div class="trophy-badge"><i class="fa-solid fa-trophy"></i> WINNER</div>
+            <div class="trophy-icon"><i class="fa-solid fa-pen-nib"></i></div>
+            <h3 class="trophy-event">10th SIIMA Awards (2022)</h3>
+            <div class="trophy-category">Best Lyricist – Kannada</div>
+            <div class="trophy-movie">Ninna Sanihake</div>
+            <p class="trophy-note">Awarded for poetic craftsmanship and emotional resonance in the title song "Ninna
+              Sanihake".</p>
+          </div>
+
+          <!-- Nominations Card -->
+          <div class="award-trophy-card glass-panel nomination-card" data-gsap="fade-up">
+            <div class="trophy-badge badge-nom"><i class="fa-solid fa-award"></i> NOMINATIONS</div>
+            <div class="trophy-icon"><i class="fa-solid fa-star"></i></div>
+            <h3 class="trophy-event">SIIMA Nominations</h3>
+            <ul class="nom-list">
+              <li><strong>8th SIIMA:</strong> Best Music Director • <em>Sarkari Hi. Pra. Shaale</em></li>
+              <li><strong>9th SIIMA:</strong> Best Music Director • <em>French Biriyani</em></li>
+              <li><strong>10th SIIMA:</strong> Best Music Director • <em>Badava Rascal</em></li>
+            </ul>
+          </div>
+
+          <!-- Awards Loading / Adding Up Card -->
+          <div class="award-trophy-card glass-panel wip-skeleton-card" data-gsap="fade-up">
+            <div class="wip-card-header">
+              <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span class="wip-card-label">Syncing More Honors...</span>
+            </div>
+            <div class="skeleton-line skeleton-title"></div>
+            <div class="skeleton-line skeleton-text"></div>
+            <div class="skeleton-line skeleton-text short"></div>
+            <p class="wip-card-note">Additional state awards, jury citations &amp; press accolades adding up soon.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- DECADE FAN TRIVIA QUIZ -->
+    <section class="section trivia-section" id="trivia">
+      <div class="container">
+        <div class="section-header text-center" data-gsap="fade-up">
+          <div class="section-tag">INTERACTIVE FAN CHALLENGE</div>
+          <h2 class="section-title">The 10-Year <span class="gradient-text">Decade Quiz</span></h2>
+          <p class="section-description">
+            How well do you know Vasuki Vaibhav’s journey from 2016 to 2026? Test your knowledge and celebrate the
+            milestone!
+          </p>
+          <div class="section-wip-pill">
+            <span class="wip-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>More trivia rounds &amp; fan rewards unlocking soon...</span>
+          </div>
+        </div>
+
+        <div class="quiz-container glass-panel" id="quizContainer" data-gsap="fade-up">
+          <div class="quiz-header">
+            <div class="quiz-progress-text">Question <span id="quizCurrentQ">1</span> of 5</div>
+            <div class="quiz-score-pill">Score: <span id="quizScore">0</span> / 5</div>
+          </div>
+
+          <div class="quiz-card" id="quizCard">
+            <h3 class="quiz-question" id="quizQuestionText">Loading question...</h3>
+            <div class="quiz-options" id="quizOptions"></div>
+            <div class="quiz-feedback" id="quizFeedback"></div>
+          </div>
+
+          <div class="quiz-footer">
+            <button class="btn btn-primary" id="quizNextBtn" style="display: none;">Next Question</button>
+            <button class="btn btn-secondary" id="quizRestartBtn" style="display: none;">Play Again</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DECADE SALUTE / PERSONAL WISHES FROM SRIRAM THIRTHAHALLI -->
+    <section class="section tribute-banner">
+      <div class="container">
+        <div class="tribute-box glass-panel text-center" data-gsap="fade-up">
+          <span class="tribute-badge">HAPPY BIRTHDAY • 10 YEARS COMPLETED (2016 – 2026)</span>
+          <h2 class="tribute-headline">Happy Birthday &amp; Heartiest Congratulations on 10 Vibing Years! <i class="fa-solid fa-cake-candles"></i></h2>
+          <p class="tribute-body">
+            From the raw, earthy soul of <em>Rama Rama Re...</em> on October 21, 2016, to the roaring energy of <em>Anna
+              From Mexico</em> in October 2026, your music has been a constant companion to our emotions, laughter, and
+            everyday life. Thank you for staying true to our roots, breaking creative boundaries, and crafting timeless
+            magic. Keep inspiring us always as you've always done — wishing you endless milestones and unforgettable
+            melodies in the decades ahead!
+          </p>
+          <div class="signature-line">
+            — Wishing you all the love & inspiration from your BIG fan <strong>Sriram Thirthahalli</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CELEBRATING BY SMILEY STUDIO SECTION -->
+    <section class="section smiley-studio-section" id="smiley-studio">
+      <div class="container text-center">
+        <a href="https://smiley-studio.in" target="_blank" rel="noopener noreferrer"
+          class="smiley-studio-link glass-panel" data-gsap="fade-up" title="Visit Smiley Studio Official Website">
+          <span class="celebrating-text">
+            Celebrating with <span class="heart-pulse"><i class="fa-solid fa-heart"></i></span> by
+            <span class="smiley-brand-text">
+              <span class="brand-smiley">Smiley</span> <span class="brand-studio">Studio</span>
+            </span>
+          </span>
+          <!-- <span class="studio-link-pill">
+            <span>smiley-studio.in</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3" />
+            </svg>
+          </span> -->
+        </a>
+      </div>
+    </section>
+
+    <!-- FULL VERSION REVEALING SOON -->
+    <section class="section reveal-soon-section" id="reveal-soon">
+      <div class="container text-center">
+        <div class="reveal-soon-pill glass-panel" data-gsap="fade-up">
+          <span class="reveal-pulse-dot" aria-hidden="true"></span>
+          <span class="reveal-soon-label">FULL VERSION REVEALING SOON</span>
+          <span class="reveal-soon-sub">This is just the First Look — expect more melodies, rare archives &amp; interactive surprises in the upcoming days <i class="fa-solid fa-rocket"></i></span>
+          <div class="reveal-progress-box">
+            <div class="first-look-track">
+              <div class="first-look-fill"></div>
+            </div>
+            <span class="reveal-progress-caption">Building Full Experience • 65% Ready</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+
+  <!-- GSAP, ScrollTrigger, and Confetti -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <!-- Custom Scripts -->
+  <script src="script.js"></script>
+</body>
+
+</html>
